@@ -18,14 +18,14 @@ Passation du projet. Lire en entier avant de commencer et tenir à jour (décisi
 
 ## Pièges Cloudflare (appris sur Mosily)
 
-- Le secret `NOTION_TOKEN` va dans **Settings → Runtime variables and secrets**, pas dans la section Build.
+- Le secret `NOTION_TOKEN` va dans **Settings → Runtime variables and secrets**, pas dans la section Build. Dans la fenêtre « Add environment variable », ne cocher que **Production** (une clé créée aussi pour Previews a bloqué l'ajout, et une clé seulement en Previews n'est pas vue par le site en ligne). Vérifier ensuite que la ligne apparaît dans le tableau, onglet **Production**.
 - Modifier un réglage depuis un onglet du tableau de bord ouvert depuis longtemps peut republier un **ancien code** : recharger la page avant, et vérifier ensuite que la dernière version correspond au dernier commit de `main`.
 - Le bouton « Add Domain » d'un Worker peut ouvrir l'ajout d'une nouvelle zone : pour brancher un domaine, passer par des enregistrements DNS + routes (voir la passation Mosily).
 
 ## À faire
 
 - [x] Projet Cloudflare **`iceprot-site`** créé le 28/11/2026 (import du dépôt existant, branche `main`, `NODE_VERSION=22`, jeton de build « iceprot-site build token »). **Adresse de test : https://iceprot-site.progeorgysimon.workers.dev** — vérifiée : page, mentions légales, fichiers, fonction `/api/contact`. Attention : dans l'assistant Cloudflare, ne pas remplir « Clone a public repository via Git URL » (cela crée une copie du dépôt) ; sélectionner le dépôt dans la liste.
-- [x] Intégration Notion « Site ICEPROT » connectée à la page CRM ICEPROT, secret `NOTION_TOKEN` en Runtime (28/11/2026). Vérifié : une demande envoyée à `/api/contact` crée bien une fiche dans « Demandes » (profil, ville, société, message, accord). Reste à valider un envoi réel depuis le site (e-mail Formspree + fiche).
+- [x] Intégration Notion « Site ICEPROT » connectée à la page CRM ICEPROT, secret `NOTION_TOKEN` en Runtime (28/11/2026). Vérifié : une demande envoyée à `/api/contact` crée bien une fiche dans « Demandes » (profil, ville, société, message, accord). Le 28/11 la clé a disparu de Production (ajoutée côté Previews) puis a été remise. reCAPTCHA du formulaire Formspree ICEPROT désactivé le 28/11/2026 (il bloquait l'envoi : erreur 403). Reste à valider un envoi réel depuis le site (e-mail Formspree + fiche).
 - [ ] Désactiver GitHub Pages sur ce dépôt une fois le site en ligne sur Cloudflare.
 - [ ] Nom de domaine, puis mise à jour des adresses (head, sitemap, llms.txt, robots.txt) et restriction de domaine Formspree.
 - [ ] Mentions légales : champs entre crochets à compléter (Cloudflare et Notion déjà ajoutés le 25/11/2026).
