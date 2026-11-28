@@ -24,7 +24,7 @@ Passation du projet. Lire en entier avant de commencer et tenir à jour (décisi
 
 ## À faire
 
-- [ ] Propriétaire : autoriser l'application Cloudflare sur le dépôt `iceprot/iceprot.github.io`, créer le projet Worker `iceprot-site` (build `npm run build`, déploiement `npx wrangler deploy`, branche `main`, `NODE_VERSION=22`).
+- [x] Projet Cloudflare **`iceprot-site`** créé le 28/11/2026 (import du dépôt existant, branche `main`, `NODE_VERSION=22`, jeton de build « iceprot-site build token »). **Adresse de test : https://iceprot-site.progeorgysimon.workers.dev** — vérifiée : page, mentions légales, fichiers, fonction `/api/contact`. Attention : dans l'assistant Cloudflare, ne pas remplir « Clone a public repository via Git URL » (cela crée une copie du dépôt) ; sélectionner le dépôt dans la liste.
 - [ ] Propriétaire : créer l'intégration Notion « Site ICEPROT » (jeton d'API), la connecter à la page CRM ICEPROT, coller la clé en secret `NOTION_TOKEN` (Runtime).
 - [ ] Désactiver GitHub Pages sur ce dépôt une fois le site en ligne sur Cloudflare.
 - [ ] Nom de domaine, puis mise à jour des adresses (head, sitemap, llms.txt, robots.txt) et restriction de domaine Formspree.
