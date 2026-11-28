@@ -25,7 +25,7 @@ Passation du projet. Lire en entier avant de commencer et tenir à jour (décisi
 ## À faire
 
 - [x] Projet Cloudflare **`iceprot-site`** créé le 28/11/2026 (import du dépôt existant, branche `main`, `NODE_VERSION=22`, jeton de build « iceprot-site build token »). **Adresse de test : https://iceprot-site.progeorgysimon.workers.dev** — vérifiée : page, mentions légales, fichiers, fonction `/api/contact`. Attention : dans l'assistant Cloudflare, ne pas remplir « Clone a public repository via Git URL » (cela crée une copie du dépôt) ; sélectionner le dépôt dans la liste.
-- [ ] Propriétaire : créer l'intégration Notion « Site ICEPROT » (jeton d'API), la connecter à la page CRM ICEPROT, coller la clé en secret `NOTION_TOKEN` (Runtime).
+- [x] Intégration Notion « Site ICEPROT » connectée à la page CRM ICEPROT, secret `NOTION_TOKEN` en Runtime (28/11/2026). Vérifié : une demande envoyée à `/api/contact` crée bien une fiche dans « Demandes » (profil, ville, société, message, accord). Reste à valider un envoi réel depuis le site (e-mail Formspree + fiche).
 - [ ] Désactiver GitHub Pages sur ce dépôt une fois le site en ligne sur Cloudflare.
 - [ ] Nom de domaine, puis mise à jour des adresses (head, sitemap, llms.txt, robots.txt) et restriction de domaine Formspree.
 - [ ] Mentions légales : champs entre crochets à compléter (Cloudflare et Notion déjà ajoutés le 25/11/2026).
